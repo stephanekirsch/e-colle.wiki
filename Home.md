@@ -5,7 +5,6 @@ E-colle est une application Web de **gestion des notes de colles en CPGE**, écr
 Elle permet la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
 
 1.  Pour les élèves:
-
 * La consultation du planning des colles, ainsi que de leurs résultats.
 
 2. Pour les colleurs:
