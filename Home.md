@@ -24,7 +24,7 @@ Elle permet (moyennant son installation sur un serveur web) la gestion des colle
     [Lien vers le manuel d'utilisation pour le secrétariat](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_eleve.pdf)
 
 1. Pour **l'administrateur** du site:
-    * La gestion de toutes les données du site (matières/classes/colleurs/élèves/enseignants/semaines de colles).    
+    * La gestion de toutes les données de base du site (matières/classes/colleurs/établissements/élèves/enseignants/semaines de colles/jours fériés).    
 
     [Lien vers le manuel d'installation](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_installation.pdf)    
 
