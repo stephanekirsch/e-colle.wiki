@@ -11,7 +11,7 @@ Elle permet (moyennant son installation sur un serveur web) la gestion des colle
 
 1. Pour **les colleurs**:
     * La notation des élèves/groupes de colle.
-    * La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s)
+    * La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s).
     * La consultation du récapitulatif des colles effectuées.
     * La gestion du planning des colles et des groupes de colle pour les enseignants des classes.    
 
@@ -26,5 +26,6 @@ Elle permet (moyennant son installation sur un serveur web) la gestion des colle
 1. Pour **l'administrateur** du site:
     * La gestion de toutes les données du site (matières/classes/colleurs/élèves/enseignants/semaines de colles)    
 
-    [Lien vers le manuel d'installation](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_installation.pdf)
+    [Lien vers le manuel d'installation](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_installation.pdf)    
+
     [Lien vers le manuel d'utilisation pour l'administrateur](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_admin.pdf)
