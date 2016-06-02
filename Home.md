@@ -2,7 +2,7 @@
 
 E-colle est une application Web de **gestion des notes de colles en CPGE**, écrite en ___python 3___ avec le framework ___Django___.
 
-Elle permet la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
+Elle permet (moyennant son installation sur un serveur web) la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
 
 1.  Pour **les élèves**:
     * La consultation du planning des colles, des programmes de colle, ainsi que de leurs résultats.     
@@ -22,3 +22,9 @@ Elle permet la gestion des colles des différentes classes d'une CPGE avec leurs
     * Le ramassage des heures de colle (en vue de leur paiement).    
 
     [Lien vers le manuel d'utilisation pour le secrétariat](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_eleve.pdf)
+
+1. Pour **l'administrateur** du site:
+    * La gestion de toutes les données du site (matières/classes/colleurs/élèves/enseignants/semaines de colles)    
+
+    [Lien vers le manuel d'installation](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_installation.pdf)
+    [Lien vers le manuel d'utilisation pour l'administrateur](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_admin.pdf)
