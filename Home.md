@@ -4,17 +4,21 @@ E-colle est une application Web de **gestion des notes de colles en CPGE**, écr
 
 Elle permet la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
 
-1.  Pour les élèves:
-* La consultation du planning des colles, ainsi que de leurs résultats.
+1.  Pour **les élèves**:
+    * La consultation du planning des colles, des programmes de colle, ainsi que de leurs résultats.     
 
-2. Pour les colleurs:
+    [Lien vers le manuel d'utilisation pour les élèves](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_eleve.pdf)
 
-* La notation des élèves/groupes de colle.
-* La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s)
-* La consultation du récapitulatif des colles effectuées.
-*La gestion du planning des colles et des groupes de colle pour les enseignants des classes.
+1. Pour **les colleurs**:
+    * La notation des élèves/groupes de colle.
+    * La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s)
+    * La consultation du récapitulatif des colles effectuées.
+    * La gestion du planning des colles et des groupes de colle pour les enseignants des classes.    
 
-3. Pour le secrétariat de l'établissement:
+    [Lien vers le manuel d'utilisation pour les colleurs](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_colleur.pdf)
 
-* La consultation du planning des colles, ainsi que des résultats des élèves.
-* Le ramassage des heures de colle (en vue de leur paiement).
+1. Pour **le secrétariat** de l'établissement:
+    * La consultation du planning des colles, ainsi que des résultats des élèves.
+    * Le ramassage des heures de colle (en vue de leur paiement).    
+
+    [Lien vers le manuel d'utilisation pour le secrétariat](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_eleve.pdf)
