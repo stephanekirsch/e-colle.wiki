@@ -1,18 +1,21 @@
 # e-colle Wiki
 
-E-colle est une application Web de ******gestion des notes de colles en CPGE******, écrite en ___python 3___ avec le framework ___Django___.
+E-colle est une application Web de **gestion des notes de colles en CPGE**, écrite en ___python 3___ avec le framework ___Django___.
 
 Elle permet la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
 
-1. 1. 1. Pour les élèves:
-* * * La consultation du planning des colles, ainsi que de leurs résultats.
+1.  Pour les élèves:
 
-1. 1. 1. Pour les colleurs:
-* * * La notation des élèves/groupes de colle.
-* * * La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s)
-* * * La consultation du récapitulatif des colles effectuées.
-* * * La gestion du planning des colles et des groupes de colle pour les enseignants des classes.
+* La consultation du planning des colles, ainsi que de leurs résultats.
 
-1. 1. 1. Pour le sécrétariat de l'établissement:
-* * * La consultation du planning des colles, ainsi que des résultats des élèves.
-* * * Le ramassage des heures de colle (en vue de leur paiement).
+2. Pour les colleurs:
+
+* La notation des élèves/groupes de colle.
+* La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s)
+* La consultation du récapitulatif des colles effectuées.
+*La gestion du planning des colles et des groupes de colle pour les enseignants des classes.
+
+3. Pour le secrétariat de l'établissement:
+
+* La consultation du planning des colles, ainsi que des résultats des élèves.
+* Le ramassage des heures de colle (en vue de leur paiement).
