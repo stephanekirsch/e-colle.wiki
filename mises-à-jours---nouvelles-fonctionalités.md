@@ -1,0 +1,11 @@
+**4/06/2016:** 
+### Création d'une branche compatible-django-1.8 
+pour pouvoir faire tourner sur un serveur avec une version de django 1.8 et éventuellement des version de python 3.2 ou 3.3 (django 1.9 ne fonctionne qu'avec une version de python >= 3.4).
+Cette branche ne suivra pas l'évolution de la branche principale.
+
+___
+
+**22/06/2016:**
+###  Création d'une branche ECTS 
+qui permet, en plus des autres fonctionnalités, de gérer les fiches de crédits et attestations ECTS des étudiants pour les professeurs des classes. Le professeur principal définit les matières ECTS ainsi que leurs coefficients par semestres, et leurs enseignants, et les différents enseignants peuvent alors attribuer les notes (A,B,C,D,E,F) à chaque étudiant de la classe pour chaque semestre. Le professeur principal peut ensuite éditer les fiches de crédits ainsi que les attestations.
+Elle sera très prochainement fusionnée avec la branche principale, avec la possibilité dans le fichier settings.py d'utiliser ou pas cette fonctionnalité
