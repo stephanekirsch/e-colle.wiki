@@ -9,4 +9,4 @@ ___
 ###  Création d'une branche ECTS 
 qui permet, en plus des autres fonctionnalités, de gérer les fiches de crédits et attestations ECTS des étudiants pour les professeurs des classes. Le professeur principal définit les matières ECTS ainsi que leurs coefficients par semestres et leurs enseignants. Les différents enseignants peuvent alors attribuer les notes (A,B,C,D,E,F) à chaque étudiant de la classe pour chaque semestre dans leur(s) matière(s). Le professeur principal peut ensuite éditer les fiches de crédits ainsi que les attestations au format pdf.
 
-Cette branche sera très prochainement fusionnée avec la branche principale, avec la possibilité dans le fichier settings.py d'utiliser ou pas cette fonctionnalité. Les fichier de documentation seront mis à jour en conséquence.
+Cette branche sera très prochainement fusionnée avec la branche principale, avec la possibilité dans le fichier settings.py d'utiliser ou pas cette fonctionnalité. Les fichiers de documentation seront mis à jour en conséquence.
