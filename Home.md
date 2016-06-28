@@ -13,7 +13,8 @@ Elle permet (moyennant son installation sur un serveur web) la gestion des colle
     * La notation des élèves/groupes de colle.
     * La consultation du planning des colles, ainsi que de leurs notes et des résultats globaux des élèves de la/les classe(s).
     * La consultation du récapitulatif des colles effectuées.
-    * La gestion du planning des colles et des groupes de colle pour les enseignants des classes.    
+    * La gestion du planning des colles et des groupes de colle pour les enseignants des classes.
+    * La gestion des crédits ECTS des élèves de la classe en fin d'année scolaire.
 
     [Lien vers le manuel d'utilisation pour les colleurs](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_colleur.pdf)
 
