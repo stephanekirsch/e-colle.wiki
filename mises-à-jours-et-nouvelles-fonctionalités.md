@@ -18,6 +18,8 @@ ___
 La branche ECTS est devenue la branche master. On a cependant le choix dans le fichier settings de ne pas utiliser les fonctionnalités relatives aux ECTS.
 L'ancienne branche master est devenue la branche v1.0 (la nouvelle branche master correspondant à la version 1.1)
 
+___
+
 **20/08/2016:**
 ### Version 1.2
 La version 1.2 (Version master actuelle) permet la gestion des langues vivantes pour les élèves, les groupes de colle et le colloscope (plus de détails dans la documentation)
