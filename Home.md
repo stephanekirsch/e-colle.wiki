@@ -23,7 +23,7 @@ Elle permet (moyennant son installation sur un serveur web) la gestion des colle
     * Le ramassage des heures de colle (en vue de leur paiement).  
     * L'édition des fiches de crédits et attestations ECTS  
 
-    [Lien vers le manuel d'utilisation pour le secrétariat](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_eleve.pdf)
+    [Lien vers le manuel d'utilisation pour le secrétariat](https://github.com/stephanekirsch/e-colle/blob/master/doc/manuel_secretariat.pdf)
 
 1. Pour **l'administrateur** du site:
     * La gestion de toutes les données de base du site (matières/classes/colleurs/établissements/élèves/enseignants/semaines de colles/jours fériés).    
