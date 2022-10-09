@@ -2,7 +2,7 @@
 
 E-colle est une application Web de **gestion des notes de colles en CPGE**, écrite en ___python 3___ avec le framework ___Django___.
 
-L'adresse du site web dédié à e-colle est la suivante: [https://e-colle.org](https://e-colle.org)
+L'adresse du site web dédié à e-colle est la suivante: [http://e-colle.org](http://e-colle.org)
 
 Elle permet (moyennant son installation sur un serveur web) la gestion des colles des différentes classes d'une CPGE avec leurs colleurs/enseignants/élèves, ce qui comprend:
 
